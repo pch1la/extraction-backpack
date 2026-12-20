@@ -1,0 +1,36 @@
+{
+  "id": "extraction-backpack",
+  "title": "Extraction Slot Backpack",
+  "description": "Слотовый рюкзак для экстракшн-кампейнов (Foundry v14 / dnd5e 6+): 10 + мод. Силы, стаки, 5 уникальных подсумков с покупкой за золото листа персонажа, Сейф и управление вылазками.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "socket": true,
+  "authors": [
+    {
+      "name": "Custom GM Module"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "4.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/backpack.mjs"
+  ],
+  "styles": [
+    "styles/backpack.css"
+  ],
+  "url": "https://github.com/pch1la/extraction-backpack",
+  "manifest": "https://raw.githubusercontent.com/pch1la/extraction-backpack/main/extraction-backpack/module.json",
+  "download": "https://github.com/pch1la/extraction-backpack/releases/download/v1.0.0/extraction-backpack.zip"
+}
